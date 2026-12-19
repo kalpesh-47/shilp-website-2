@@ -114,14 +114,15 @@ function init(section) {
     root.add(temple);
     temple.updateMatrixWorld(true);
 
-    // Gather each stage's meshes. The pillars are one instanced mesh at the scene root; they are stage 5 (index 4).
+    // Gather each stage's meshes. One-off parts sit under nodes stage_0 .. stage_7. Repeated parts (pillars, domes,
+    // ceilings, shikhara pieces, kalashes) are instanced meshes at the scene root, named s<stage>_<part>.
     const groups = Array.from({ length: 8 }, () => []);
     temple.traverse((o) => {
       if (!o.isMesh) return;
       let n = o, idx = -1;
-      while (n) { const m = /^stage_(\d)$/.exec(n.name); if (m) { idx = +m[1]; break; } n = n.parent; }
-      if (idx < 0 && o.isInstancedMesh) idx = 4;
+      while (n && idx < 0) { const m = /^stage_(\d)$/.exec(n.name) || /^s(\d)_/.exec(n.name); if (m) idx = +m[1]; n = n.parent; }
       if (idx >= 0) groups[idx].push(o);
+      else console.warn('3D build: no stage for', o.name);
     });
 
     const rootInv = { value: new THREE.Matrix4() };

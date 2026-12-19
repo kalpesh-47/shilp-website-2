@@ -36,21 +36,33 @@ js/raise.js             home page 3D build (three.js)
 js/pillar.js            crafts page pillar viewer (three.js)
 js/ar.js                AR page views and notes (model-viewer)
 icons/mark.svg          the brand mark
-assets/models/          temple_build.glb  912 KB   3D build on the home page, no UVs, Meshopt, pillars instanced
-                        temple_ar.glb     833 KB   AR model for model-viewer and Android, Draco, with UVs and texture
-                        temple_ar.usdz    7.6 MB   AR model for iPhone and iPad (Quick Look)
-                        pillar_detail.glb 194 KB   the pillar on the crafts page
+assets/models/          temple_build.glb  611 KB   3D build on the home page: Meshopt, repeated parts GPU-instanced, no ceilings
+                        temple_ar.glb     872 KB   AR model for model-viewer and Android: Draco, with UVs, texture and ceilings
+                        temple_ar.usdz    5.1 MB   AR model for iPhone and iPad (Quick Look)
+                        pillar_detail.glb 129 KB   the pillar on the crafts page, 11.5 k triangles
 assets/img/             Cycles renders, each as AVIF and WebP
 assets/drawings/        SVGs made from the project's DXF drawings
 assets/textures/        sandstone.jpg, projected onto the 3D build in the shader
 ```
 
+## How the models are kept light
+
+The source temple is 2.5 M triangles. The web models store **71 k unique triangles**, by doing what the Unreal version does: every repeated part is stored once and placed many times.
+
+- **Repeated whole parts** are stored once each: the 18 pillars, the three small domes, the kalashes and shringas of the shikhara, and the rail pieces. Copies are found by geometry, and each copy's exact turn and position is computed from its vertices. A near-copy that is mirrored or differs stays a part of its own.
+- **The ceilings** are rings of identical carved motifs. They are split into their pieces, and each motif is stored once: about 2.3 k triangles for all four ceilings. Beads under 6 cm are dropped; they can't be seen from the floor.
+- **The square ceiling** placed under the front dome is copied under the two side domes, turned 90° about the big dome's centre.
+- **Heavy parts** are reduced: planar faces dissolved, then collapsed on a curve (a 101 k pillar becomes 4 k). Parts under 2,000 triangles are only cleaned of flat faces, and their shape is kept.
+- **The home page** draws 197 k triangles in about 30 draw calls. The ceilings are left out of its model, because its camera never goes inside.
+- **AR** draws 345 k. The AR GLB shares meshes between nodes rather than using EXT_mesh_gpu_instancing, because Android's Scene Viewer isn't known to support that extension.
+
 ## Where the assets come from
 
 Everything in `assets/` was made from the project files in background Blender 5.2.1 runs that only read from disk. Nothing in `D:\Temple_VR_Project` was changed. The scripts, raw exports and logs are in `C:\Users\sompu\Documents\Claude Works\Temple3D_Web_Work`:
 
-- `scripts/export_web.py` exports the models, by stage, from `TMP_Arch_Wall_SegmentA_MESH_v01_Unreal Export.blend`. Then `gltf-transform optimize` compresses them (installed in that folder only).
-- `scripts/render_site.py` makes all the renders (`hero`, `stages`, `parts`, `aarti`, `elevation`).
+- `scripts/export_web.py` exports the models, by stage, from `TMP_Arch_Wall_SegmentA_MESH_v01_Unreal Export.blend`, and finds the repeated parts. Then `gltf-transform optimize` compresses them: Meshopt with `--instance-min 2` for the build, Draco without instancing for AR. Next, `scripts/slim_glb_json.js` rounds node transforms, drops copy names, and fixes a `texCoord -1` that Blender writes. gltf-transform is installed in that folder only.
+- `scripts/find_repeats.py` and `scripts/islands.py` are the read-only reports used to find the repeated parts.
+- `scripts/render_site.py` makes all the renders (`hero`, `stages`, `parts`, `aarti`, `elevation`, and `ceiling`, a check render looking up from the mandapa floor).
 - `scripts/dxf2svg_site.js` makes the SVG drawings from the DXF files in `01_References\Architectural_Drawings`.
 
 To redo a render: `blender.exe -b --factory-startup --python scripts/render_site.py -- "<work folder>" hero 128`, then copy the files into `assets/img/`, replacing `_` with `-` in the names.
@@ -71,6 +83,6 @@ In the browser preview at 1024 × 768 and at 375 × 812 (phone):
 - The console is clean on all six pages.
 - Layout shift is 0 and nothing overflows sideways at phone width.
 - Every local link and asset loads, and `/pramana/` works.
-- The 3D build runs in 11 draw calls, about 181 k triangles.
+- The 3D build draws about 197 k triangles.
 
 Reduced motion is handled in the code, but not tested with the setting switched on. With it on: the flag and pillar don't move by themselves, the build follows the scroll without easing, drawings appear at once, and smooth scrolling is off.
