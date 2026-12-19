@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Begin a temple · Shilp</title>
+<meta name="description" content="Tell us about the temple you are planning.">
+<meta name="theme-color" content="#F3EEE6">
+<link rel="icon" href="icons/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@300;400&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,400&family=Tiro+Devanagari+Hindi&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="head head--over" data-head>
+  <div class="wrap head__in">
+    <a class="brand" href="index.html" aria-label="Shilp, home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><use href="icons/mark.svg#m"/></svg>
+      <b>Shilp</b><span lang="hi">शिल्प</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <ul>
+        <li><a href="temples.html">Temples</a></li>
+        <li><a href="crafts.html">Crafts</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="ar-vr.html">AR &amp; VR</a></li>
+        <li><a href="pramana/">Pramana</a></li>
+        <li class="nav__cta"><a class="btn" href="contact.html">Begin a temple</a></li>
+      </ul>
+    </nav>
+    <a class="btn" href="contact.html">Begin a temple</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-menu>Menu</button>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="page-head" aria-labelledby="k-title">
+  <div class="wrap">
+    <h1 class="display" id="k-title">Begin a temple.<span class="hi" lang="hi">मंदिर का आरंभ।</span></h1>
+    <p class="lede">Tell us about the temple you have in mind: where it will stand, who it is for, and what stage you are at. We will reply to arrange a first conversation.</p>
+  </div>
+</section>
+
+<section class="sec sec--tight" aria-label="Enquiry form" style="padding-top:0">
+  <div class="wrap">
+    <form class="form" data-form novalidate>
+      <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required><p class="err" aria-live="polite"></p></div>
+      <div class="field"><label for="f-contact">Email or phone</label><input id="f-contact" name="contact" autocomplete="email" required><p class="err" aria-live="polite"></p></div>
+      <div class="field"><label for="f-place">Where the temple will stand</label><input id="f-place" name="place" placeholder="Town or village, state"><p class="err"></p></div>
+      <div class="field"><label for="f-kind">The project</label>
+        <select id="f-kind" name="kind"><option>A new temple</option><option>Renovating or extending a temple</option><option>A shrine for a home</option><option>Something else</option></select><p class="err"></p></div>
+      <div class="field full"><label for="f-msg">About the temple</label><textarea id="f-msg" name="message" required placeholder="The deity, the size of the site, the community it serves, any timeline."></textarea><p class="err" aria-live="polite"></p></div>
+      <div class="full"><button class="btn" type="submit">Send</button></div>
+      <div class="form__done" data-done hidden tabindex="-1"><p class="h3">Thank you.</p><p class="small">This form is a preview and is not connected yet, so nothing has been sent.</p></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot__mark" aria-hidden="true">शिल्प</p>
+    <div class="foot__cols">
+      <div><h2>Shilp</h2><p class="small">Stone temples in the Nagara tradition, designed in full and shown in 3D and AR before they are built.</p></div>
+      <div><h2>Temples</h2><ul><li><a href="temples.html">The eight stages</a></li><li><a href="crafts.html">Crafts and stones</a></li><li><a href="work.html">Work</a></li></ul></div>
+      <div><h2>See it</h2><ul><li><a href="ar-vr.html">AR &amp; VR</a></li><li><a href="pramana/">Pramana</a></li></ul></div>
+      <div><h2>Talk to us</h2><ul><li><a href="contact.html">Begin a temple</a></li></ul></div>
+    </div>
+    <p class="small" style="margin-top:40px">All images are design renders of our study temple. © <span data-year>2026</span> Shilp.</p>
+  </div>
+</footer>
+
+<script src="js/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AR & VR · Shilp</title>
+<meta name="description" content="Place our study temple in your own space with your phone: on a table as a model, or at full size on the ground.">
+<meta name="theme-color" content="#14110E">
+<link rel="icon" href="icons/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@300;400&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,400&family=Tiro+Devanagari+Hindi&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+</head>
+<body class="ar">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="head head--over" data-head>
+  <div class="wrap head__in">
+    <a class="brand" href="index.html" aria-label="Shilp, home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><use href="icons/mark.svg#m"/></svg>
+      <b>Shilp</b><span lang="hi">शिल्प</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <ul>
+        <li><a href="temples.html">Temples</a></li>
+        <li><a href="crafts.html">Crafts</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="ar-vr.html">AR &amp; VR</a></li>
+        <li><a href="pramana/">Pramana</a></li>
+        <li class="nav__cta"><a class="btn" href="contact.html">Begin a temple</a></li>
+      </ul>
+    </nav>
+    <a class="btn" href="contact.html">Begin a temple</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-menu>Menu</button>
+  </div>
+</header>
+
+<main id="main">
+
+<h1 class="vh">The temple in AR and VR</h1>
+<section class="ar__stage" aria-label="The temple in 3D">
+  <model-viewer data-mv
+    src="assets/models/temple_ar.glb"
+    ios-src="assets/models/temple_ar.usdz"
+    alt="Our study temple in 3D: a pink sandstone temple with a shikhara, a domed hall of pillars and a stepped platform. Drag to turn it."
+    ar ar-modes="webxr scene-viewer quick-look" ar-placement="floor" ar-scale="auto"
+    camera-controls touch-action="pan-y" interaction-prompt="none"
+    camera-orbit="-32deg 80deg auto" poster="assets/img/stage-7.webp" camera-target="0m 6m 6.5m" field-of-view="32deg"
+    min-camera-orbit="auto 20deg 14m" max-camera-orbit="auto 92deg 80m"
+    environment-image="neutral" exposure="0.78" shadow-intensity="1" shadow-softness="0.8" tone-mapping="aces">
+    <button class="hotspot" slot="hotspot-shikhara" data-position="0m 10.6m 2.1m" data-normal="0 0 1" tabindex="-1">Shikhara <i lang="hi">शिखर</i></button>
+    <button class="hotspot" slot="hotspot-kalash" data-position="0m 15.1m 0.3m" data-normal="0 0 1" tabindex="-1">Kalash <i lang="hi">कलश</i></button>
+    <button class="hotspot" slot="hotspot-mandapa" data-position="0m 10.2m 8.9m" data-normal="0 0 1" tabindex="-1">Mandapa <i lang="hi">मंडप</i></button>
+    <button class="hotspot" slot="hotspot-jagati" data-position="5m 2.3m 13.2m" data-normal="0 0 1" tabindex="-1">Jagati <i lang="hi">जगती</i></button>
+    <button class="btn ar__btn" slot="ar-button" type="button">View in your space</button>
+  </model-viewer>
+  <div class="ar__views" role="group" aria-label="Views">
+    <button type="button" aria-pressed="true" data-view="-32deg 80deg auto|0m 6m 6.5m">Front</button>
+    <button type="button" aria-pressed="false" data-view="90deg 84deg 42m|0m 7m 6m">Side</button>
+    <button type="button" aria-pressed="false" data-view="-20deg 30deg 54m|0m 3m 6m">From above</button>
+    <button type="button" aria-pressed="false" data-view="-8deg 88deg 15m|0m 5.5m 9m">Under the mandapa</button>
+  </div>
+  <p class="ar__note small" data-ar-note>On a computer, drag to turn the temple and scroll to come closer. Open this page on your phone to place it.</p>
+</section>
+
+<section class="sec" aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="split">
+      <h2 class="h2" id="how-title">Your courtyard, at full size.<span class="hi" lang="hi">पूरे आकार में।</span></h2>
+      <div>
+        <p class="lede">The model is built at true size, so what you see on your phone is the temple as it will stand: 56 feet to the top of the flag pole, the platform 71 feet across.</p>
+        <p>It opens at full size. Pinch it down and it becomes a model on your table, about the size of a tray at 1 : 50; spread your fingers and it grows back to full size.</p>
+      </div>
+    </div>
+    <ol class="ar-steps">
+      <li><b>One</b><h3>Open on your phone</h3><p class="small">Android with ARCore, or an iPhone or iPad. Tap <em>View in your space</em>.</p></li>
+      <li><b>Two</b><h3>Find the ground</h3><p class="small">Move the phone slowly over the floor or the ground outside until it is found.</p></li>
+      <li><b>Three</b><h3>Set it down</h3><p class="small">Tap to place it. Drag to turn it, pinch to make it a table-top model, and walk around it.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="vr-title" style="border-top:1px solid var(--night-rule)">
+  <div class="wrap split">
+    <h2 class="h2" id="vr-title">And a walk through it in VR.</h2>
+    <div>
+      <p class="lede">For a temple we are designing, we also build a walkthrough in Unreal Engine for VR headsets: climb the steps, stand under the domes, look up into the shikhara, at true size and in the light of the site.</p>
+      <p><a class="textlink" href="contact.html">Ask about a VR walkthrough</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot__mark" aria-hidden="true">शिल्प</p>
+    <div class="foot__cols">
+      <div><h2>Shilp</h2><p class="small">Stone temples in the Nagara tradition, designed in full and shown in 3D and AR before they are built.</p></div>
+      <div><h2>Temples</h2><ul><li><a href="temples.html">The eight stages</a></li><li><a href="crafts.html">Crafts and stones</a></li><li><a href="work.html">Work</a></li></ul></div>
+      <div><h2>See it</h2><ul><li><a href="ar-vr.html">AR &amp; VR</a></li><li><a href="pramana/">Pramana</a></li></ul></div>
+      <div><h2>Talk to us</h2><ul><li><a href="contact.html">Begin a temple</a></li></ul></div>
+    </div>
+    <p class="small" style="margin-top:40px">All images are design renders of our study temple. © <span data-year>2026</span> Shilp.</p>
+  </div>
+</footer>
+
+<script src="js/site.js" defer></script>
+<script src="js/ar.js" defer></script>
+</body>
+</html>

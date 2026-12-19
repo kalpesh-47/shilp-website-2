@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shilp · Stone temples, drawn to the last moulding</title>
+<meta name="description" content="Shilp designs Nagara stone temples and lets you walk around them, and stand one in your own courtyard in AR, before a single stone is cut.">
+<meta name="theme-color" content="#F3EEE6">
+<link rel="icon" href="icons/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@300;400&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,400&family=Tiro+Devanagari+Hindi&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="head head--over" data-head>
+  <div class="wrap head__in">
+    <a class="brand" href="index.html" aria-label="Shilp, home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><use href="icons/mark.svg#m"/></svg>
+      <b>Shilp</b><span lang="hi">शिल्प</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <ul>
+        <li><a href="temples.html">Temples</a></li>
+        <li><a href="crafts.html">Crafts</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="ar-vr.html">AR &amp; VR</a></li>
+        <li><a href="pramana/">Pramana</a></li>
+        <li class="nav__cta"><a class="btn" href="contact.html">Begin a temple</a></li>
+      </ul>
+    </nav>
+    <a class="btn" href="contact.html">Begin a temple</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-menu>Menu</button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============================================================ hero -->
+<section class="hero" aria-labelledby="hero-title">
+  <picture>
+    <source media="(max-width: 760px) and (orientation: portrait)" srcset="assets/img/hero-portrait.avif" type="image/avif">
+    <source media="(max-width: 760px) and (orientation: portrait)" srcset="assets/img/hero-portrait.webp" type="image/webp">
+    <source media="(max-aspect-ratio: 3/2)" srcset="assets/img/hero-43.avif" type="image/avif">
+    <source media="(max-aspect-ratio: 3/2)" srcset="assets/img/hero-43.webp" type="image/webp">
+    <source srcset="assets/img/hero-dusk.avif" type="image/avif">
+    <img class="hero__img" src="assets/img/hero-dusk.webp" width="2400" height="1500" alt="A pink sandstone temple at sunrise: a mandapa of carved pillars under three domes, the shikhara rising behind it, and a saffron flag at the top." fetchpriority="high">
+  </picture>
+  <div class="wrap hero__copy">
+    <h1 class="display" id="hero-title">A temple, raised stone by stone.<span class="hi" lang="hi">पत्थर पर पत्थर, एक मंदिर।</span></h1>
+    <p class="lede">We design Nagara stone temples down to the last moulding. Then we let you walk around yours, and stand it in your own courtyard, before a single stone is cut.</p>
+    <div class="hero__acts">
+      <a class="btn" href="#raise">See how it rises</a>
+      <a class="btn btn--line" href="ar-vr.html">Place it in AR</a>
+    </div>
+  </div>
+  <p class="hero__cap caption">Design render of our study temple at sunrise.</p>
+</section>
+
+<!-- ============================================================ intro -->
+<section class="sec" aria-labelledby="intro-title">
+  <div class="wrap">
+    <div class="split">
+      <h2 class="h2" id="intro-title">Built the way temples have always been built. Seen before it is built.</h2>
+      <div>
+        <p class="lede">Every temple we draw follows the order of the shastras: the platform, the base, the walls, the hall, the spire, the crown. Our study temple was modelled in exactly that order, moulding by moulding, so the same model gives the masons their drawings and gives you a temple you can turn in your hand.</p>
+        <p><a class="textlink" href="temples.html">How a temple is put together</a></p>
+      </div>
+    </div>
+    <div class="facts">
+      <div><b class="num">55′ 10″</b><span>from the ground to the top of the dhwaja</span></div>
+      <div><b class="num">18</b><span>carved pillars in the mandapa</span></div>
+      <div><b class="num">71′ × 69′</b><span>across the jagati, the stepped platform</span></div>
+      <div><b class="num">8</b><span>stages, from the first stone to the flag</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ raise: scroll build -->
+<section class="sec sec--paper2 raise" id="raise" aria-labelledby="raise-title" data-raise>
+  <div class="wrap">
+    <div class="raise__intro">
+      <h2 class="h2" id="raise-title">Eight stages, from the first stone to the flag.</h2>
+      <p class="lede">Scroll, and the temple goes up in the order it is built. Drag it to turn it. Change the stone to see it in marble or golden sandstone.</p>
+    </div>
+
+    <div class="raise__body">
+      <div class="raise__sticky">
+        <div class="raise__view" data-view>
+          <img class="is-on" src="assets/img/stage-0.webp" width="1250" height="1000" alt="Stage 1: the foundation stones laid at the centre of the sanctum." data-shot="0">
+          <img src="assets/img/stage-1.webp" width="1250" height="1000" alt="" loading="lazy" data-shot="1">
+          <img src="assets/img/stage-2.webp" width="1250" height="1000" alt="" loading="lazy" data-shot="2">
+          <img src="assets/img/stage-3.webp" width="1250" height="1000" alt="" loading="lazy" data-shot="3">
+          <img src="assets/img/stage-4.webp" width="1250" height="1000" alt="" loading="lazy" data-shot="4">
+          <img src="assets/img/stage-5.webp" width="1250" height="1000" alt="" loading="lazy" data-shot="5">
+          <img src="assets/img/stage-6.webp" width="1250" height="1000" alt="" loading="lazy" data-shot="6">
+          <img src="assets/img/stage-7.webp" width="1250" height="1000" alt="" loading="lazy" data-shot="7">
+          <canvas aria-label="The temple in 3D. Drag sideways to turn it." role="img" data-canvas></canvas>
+        </div>
+        <div class="raise__bar">
+          <fieldset class="stones" data-stones>
+            <legend>Stone</legend>
+            <label><input type="radio" name="stone" value="bansi" checked><span style="--sw:#B87A62">Bansi Paharpur</span></label>
+            <label><input type="radio" name="stone" value="makrana"><span style="--sw:#E8E2D6">Makrana marble</span></label>
+            <label><input type="radio" name="stone" value="jaisalmer"><span style="--sw:#C9A15F">Jaisalmer</span></label>
+          </fieldset>
+          <p class="small" aria-live="polite" data-status>Stage 1 of 8</p>
+        </div>
+      </div>
+
+      <ol class="stages">
+        <li class="stage is-on" data-stage>
+          <span class="stage__n">One</span>
+          <h3 class="h3">Shilanyas <span class="deva" lang="hi">शिलान्यास</span></h3>
+          <p>The foundation stones are laid at the centre of what will be the sanctum. Everything that follows is measured out from this point.</p>
+        </li>
+        <li class="stage" data-stage>
+          <span class="stage__n">Two</span>
+          <h3 class="h3">Jagati <span class="deva" lang="hi">जगती</span></h3>
+          <p>The stepped platform lifts the temple off the ground. Its cut corners and three flights of steps set out the plan of everything above.</p>
+          <p class="dim">7′ 5″ high · 71′ × 69′</p>
+        </li>
+        <li class="stage" data-stage>
+          <span class="stage__n">Three</span>
+          <h3 class="h3">Pitha <span class="deva" lang="hi">पीठ</span></h3>
+          <p>The base mouldings of the sanctum, course over course. They carry the walls and throw a band of shadow that marks the floor of the shrine.</p>
+          <p class="dim">18′ 7″ across · floor at 9′ 5″</p>
+        </li>
+        <li class="stage" data-stage>
+          <span class="stage__n">Four</span>
+          <h3 class="h3">Mandovara <span class="deva" lang="hi">मंडोवर</span></h3>
+          <p>The walls of the garbhagriha, the sanctum. They step in and out in projections that will run all the way up into the spire.</p>
+          <p class="dim">15′ 2″ across the wall · up to 21′ 7″</p>
+        </li>
+        <li class="stage" data-stage>
+          <span class="stage__n">Five</span>
+          <h3 class="h3">Mandapa <span class="deva" lang="hi">मंडप</span></h3>
+          <p>The hall of eighteen pillars, where people gather before the shrine. Its three domes are built up in rings of corbelled stone.</p>
+          <p class="dim">pillars 12′ 0″ · domes to 37′ 6″</p>
+        </li>
+        <li class="stage" data-stage>
+          <span class="stage__n">Six</span>
+          <h3 class="h3">Shikhara <span class="deva" lang="hi">शिखर</span></h3>
+          <p>The spire over the sanctum, clustered with smaller spires that repeat its shape. It is the mountain the temple is named for.</p>
+          <p class="dim">rises 23′ 10″ · to 45′ 3″</p>
+        </li>
+        <li class="stage" data-stage>
+          <span class="stage__n">Seven</span>
+          <h3 class="h3">Amalaka <span class="deva" lang="hi">आमलक</span></h3>
+          <p>The ribbed ring stone that caps the spire, shaped after the amla fruit. It locks the top of the shikhara together.</p>
+          <p class="dim">45′ 3″ to 47′ 8″</p>
+        </li>
+        <li class="stage" data-stage>
+          <span class="stage__n">Eight</span>
+          <h3 class="h3">Kalash and dhwaja <span class="deva" lang="hi">कलश और ध्वज</span></h3>
+          <p>The gold kalash is set on the amalaka and the flag is raised above it. The temple is complete.</p>
+          <p class="dim">kalash to 49′ 10″ · flag pole to 55′ 10″</p>
+          <p><a class="textlink" href="temples.html">The stages in detail, with drawings</a></p>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ drawings -->
+<section class="sec" aria-labelledby="draw-title">
+  <div class="wrap">
+    <div class="split">
+      <h2 class="h2" id="draw-title">Drawn before it is carved.</h2>
+      <p class="lede">The model and the drawings are one. Every moulding in the 3D temple comes from a measured profile, and every profile goes to the workshop as a drawing the masons can mark out on the stone.</p>
+    </div>
+    <div class="plates">
+      <figure class="plate drawing">
+        <img class="ink" src="assets/drawings/temple-elevation.svg" width="956" height="707" alt="Line drawing: elevation of the temple, with the shikhara on the left and the domed mandapa on the right." loading="lazy">
+        <figcaption class="caption">Elevation of the study temple, from the working drawing.</figcaption>
+      </figure>
+      <figure class="plate drawing">
+        <img class="ink" src="assets/drawings/temple-plan.svg" width="862" height="873" alt="Line drawing: plan of the temple, showing the sanctum, the hall of pillars and the steps." loading="lazy">
+        <figcaption class="caption">Plan at the floor of the mandapa.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ parts -->
+<section class="sec sec--tight sec--paper2" aria-labelledby="parts-title">
+  <div class="wrap">
+    <div class="split">
+      <h2 class="h2" id="parts-title">Close enough to touch.</h2>
+      <p class="lede">The model is carved, not suggested. Here are three of its parts, rendered from the same model you can turn above.</p>
+    </div>
+    <div class="parts">
+      <figure class="part">
+        <picture><source srcset="assets/img/part-pillars.avif" type="image/avif"><img src="assets/img/part-pillars.webp" width="1200" height="1500" alt="The pillars of the mandapa, each with a carved base, a banded shaft and a bracketed capital." loading="lazy"></picture>
+        <figcaption><h3 class="h3">Stambha</h3><p>The mandapa's pillars, each one cut with a pot-shaped base, a banded shaft and a bracket capital.</p></figcaption>
+      </figure>
+      <figure class="part">
+        <picture><source srcset="assets/img/part-shikhara.avif" type="image/avif"><img src="assets/img/part-shikhara.webp" width="1200" height="1500" alt="The shikhara, a curved spire covered in smaller spires, with the saffron flag above." loading="lazy"></picture>
+        <figcaption><h3 class="h3">Shikhara</h3><p>Smaller spires, the urushringas, climb the main one, each a copy of the whole.</p></figcaption>
+      </figure>
+      <figure class="part">
+        <picture><source srcset="assets/img/part-door.avif" type="image/avif"><img src="assets/img/part-door.webp" width="1200" height="1500" alt="The carved doorway of the sanctum, seen from inside the mandapa, with a wooden lattice door." loading="lazy"></picture>
+        <figcaption><h3 class="h3">Dwar</h3><p>The doorway of the sanctum, framed in carved jambs and a lintel, seen from the hall.</p></figcaption>
+      </figure>
+    </div>
+    <p style="margin-top:48px"><a class="textlink" href="crafts.html">More on the crafts and the stones</a></p>
+  </div>
+</section>
+
+<!-- ============================================================ AR -->
+<section class="night" aria-labelledby="ar-title">
+  <picture>
+    <source srcset="assets/img/aarti-night.avif" type="image/avif">
+    <img src="assets/img/aarti-night.webp" width="2400" height="1500" alt="" loading="lazy">
+  </picture>
+  <div class="wrap night__in">
+    <h2 class="h2" id="ar-title">Stand it in your courtyard.<span class="hi" lang="hi">अपने आँगन में देखिए।</span></h2>
+    <p class="lede">Open the temple on your phone and set it down on a table as a model, or at full size on the ground where it will stand. Walk under the mandapa. Look up at the shikhara.</p>
+    <div class="hero__acts"><a class="btn" href="ar-vr.html">Open the temple in AR</a></div>
+  </div>
+</section>
+
+<!-- ============================================================ how a project runs -->
+<section class="sec" aria-labelledby="steps-title">
+  <div class="wrap">
+    <h2 class="h2" id="steps-title">How a temple comes to be.</h2>
+    <ol class="steps4">
+      <li><b>First</b><h3 class="h3">Listen</h3><p>The deity, the site, the community it serves, the budget. We visit, measure and photograph the ground.</p></li>
+      <li><b>Then</b><h3 class="h3">Draw</h3><p>Plan, elevation and every moulding, in proportion to the sanctum, following the shastras and your priests' guidance.</p></li>
+      <li><b>Then</b><h3 class="h3">See</h3><p>You walk around the temple in 3D, stand it on the site in AR, and change it until it is right.</p></li>
+      <li><b>Last</b><h3 class="h3">Carve</h3><p>Drawings go to the workshop, stone by stone. We stay with the work until the flag is raised.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================================================ begin -->
+<section class="sec dark begin" aria-labelledby="begin-title">
+  <div class="wrap">
+    <p class="small" id="begin-title">For trusts, communities and families planning a temple</p>
+    <a class="big" href="contact.html">Begin a temple with us</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot__mark" aria-hidden="true">शिल्प</p>
+    <div class="foot__cols">
+      <div><h2>Shilp</h2><p class="small">Stone temples in the Nagara tradition, designed in full and shown in 3D and AR before they are built.</p></div>
+      <div><h2>Temples</h2><ul><li><a href="temples.html">The eight stages</a></li><li><a href="crafts.html">Crafts and stones</a></li><li><a href="work.html">Work</a></li></ul></div>
+      <div><h2>See it</h2><ul><li><a href="ar-vr.html">AR &amp; VR</a></li><li><a href="pramana/">Pramana</a></li></ul></div>
+      <div><h2>Talk to us</h2><ul><li><a href="contact.html">Begin a temple</a></li></ul></div>
+    </div>
+    <p class="small" style="margin-top:40px">All images are design renders of our study temple. © <span data-year>2026</span> Shilp.</p>
+  </div>
+</footer>
+
+<script src="js/site.js" defer></script>
+<script type="module" src="js/raise.js"></script>
+</body>
+</html>

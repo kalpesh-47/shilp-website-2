@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crafts · Shilp</title>
+<meta name="description" content="The carved parts of a Nagara temple, the stones we design in, and a pillar you can turn in 3D.">
+<meta name="theme-color" content="#F3EEE6">
+<link rel="icon" href="icons/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@300;400&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,400&family=Tiro+Devanagari+Hindi&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="head head--over" data-head>
+  <div class="wrap head__in">
+    <a class="brand" href="index.html" aria-label="Shilp, home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><use href="icons/mark.svg#m"/></svg>
+      <b>Shilp</b><span lang="hi">शिल्प</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <ul>
+        <li><a href="temples.html">Temples</a></li>
+        <li><a href="crafts.html">Crafts</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="ar-vr.html">AR &amp; VR</a></li>
+        <li><a href="pramana/">Pramana</a></li>
+        <li class="nav__cta"><a class="btn" href="contact.html">Begin a temple</a></li>
+      </ul>
+    </nav>
+    <a class="btn" href="contact.html">Begin a temple</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-menu>Menu</button>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="page-head" aria-labelledby="c-title">
+  <div class="wrap">
+    <h1 class="display" id="c-title">The crafts of a temple.<span class="hi" lang="hi">मंदिर का शिल्प।</span></h1>
+    <p class="lede">A stone temple is hundreds of carved parts, traditionally locked together without mortar. Here are the ones that give it its character, and the stones they are cut from.</p>
+  </div>
+</section>
+
+<section class="sec sec--tight sec--paper2" aria-labelledby="p-title">
+  <div class="wrap split split--even" style="align-items:center">
+    <div class="viewer" data-pillar>
+      <canvas aria-label="A mandapa pillar in 3D. Drag to turn it." role="img"></canvas>
+      <span class="label" data-at="0.06">Kumbhi <i lang="hi">कुंभी</i></span>
+      <span class="label" data-at="0.42">Stambha <i lang="hi">स्तंभ</i></span>
+      <span class="label" data-at="0.80">Bharani <i lang="hi">भरणी</i></span>
+      <span class="label" data-at="0.96">Shirsha <i lang="hi">शीर्ष</i></span>
+      <p class="viewer__hint caption">Drag to turn</p>
+    </div>
+    <div>
+      <h2 class="h2" id="p-title">One pillar, four parts.</h2>
+      <p class="lede" style="margin-top:24px">The eighteen pillars of the mandapa are 12 feet tall and identical, so each is drawn once and carved eighteen times.</p>
+      <dl class="tbl" style="display:grid;grid-template-columns:auto 1fr;gap:0 24px;margin-top:28px">
+        <dt><b>Kumbhi</b></dt><dd class="small" style="margin:0 0 14px">The pot-shaped base that spreads the load onto the floor.</dd>
+        <dt><b>Stambha</b></dt><dd class="small" style="margin:0 0 14px">The shaft, square below and turning octagonal above, banded with carving.</dd>
+        <dt><b>Bharani</b></dt><dd class="small" style="margin:0 0 14px">The cushion capital.</dd>
+        <dt><b>Shirsha</b></dt><dd class="small" style="margin:0 0 14px">The bracket that receives the beams of the roof.</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="parts2-title">
+  <div class="wrap">
+    <h2 class="h2" id="parts2-title">Parts of the temple.</h2>
+    <div class="pieces">
+      <figure class="piece"><picture><source srcset="assets/img/part-shikhara.avif" type="image/avif"><img src="assets/img/part-shikhara.webp" width="1200" height="1500" alt="The shikhara, covered in smaller spires, with the flag above." loading="lazy"></picture>
+        <figcaption><h2 class="h3">Shikhara <span class="deva" lang="hi">शिखर</span></h2><p>The curved spire over the sanctum. The smaller spires on its faces, the urushringas, each repeat its shape, so the whole reads as a range of peaks.</p></figcaption></figure>
+      <figure class="piece"><picture><source srcset="assets/img/part-dome.avif" type="image/avif"><img src="assets/img/part-dome.webp" width="1200" height="1500" alt="The ribbed dome of the mandapa, with a smaller dome beside it." loading="lazy"></picture>
+        <figcaption><h2 class="h3">Gumbaj <span class="deva" lang="hi">गुंबज</span></h2><p>The domes of the mandapa are corbelled: ring on ring of stone, each stepping in a little, closed by a finial at the top.</p></figcaption></figure>
+      <figure class="piece"><picture><source srcset="assets/img/part-door.avif" type="image/avif"><img src="assets/img/part-door.webp" width="1200" height="1500" alt="The doorway of the sanctum with a wooden lattice door." loading="lazy"></picture>
+        <figcaption><h2 class="h3">Dwar <span class="deva" lang="hi">द्वार</span></h2><p>The doorway of the sanctum, its jambs and lintel carved in bands. It is the one opening into the garbhagriha.</p></figcaption></figure>
+      <figure class="piece"><picture><source srcset="assets/img/part-kalash.avif" type="image/avif"><img src="assets/img/part-kalash.webp" width="1200" height="1500" alt="The gold kalash on the amalaka, with the saffron flag beside it." loading="lazy"></picture>
+        <figcaption><h2 class="h3">Kalash <span class="deva" lang="hi">कलश</span></h2><p>The finial set on the amalaka at the very top of the spire, in gilded metal, with the flag pole beside it.</p></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--paper2" aria-labelledby="stone-title">
+  <div class="wrap">
+    <div class="split">
+      <h2 class="h2" id="stone-title">The stones.</h2>
+      <p class="lede">We draw every temple for a particular stone, because the stone decides how fine the carving can be and how the temple looks in the light. These are the three we show on the home page.</p>
+    </div>
+    <ol class="steps4" style="grid-template-columns:repeat(3,1fr)">
+      <li><b style="display:flex;align-items:center;gap:10px"><span style="width:14px;height:14px;border-radius:50%;background:#B87A62"></span>Rajasthan</b><h3 class="h3">Bansi Paharpur</h3><p>A fine-grained pink sandstone from Bharatpur, soft enough to carve deeply when fresh. The stone of our study temple.</p></li>
+      <li><b style="display:flex;align-items:center;gap:10px"><span style="width:14px;height:14px;border-radius:50%;background:#E8E2D6;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)"></span>Rajasthan</b><h3 class="h3">Makrana marble</h3><p>A dense white marble that takes a polish and holds the finest detail. Heavier, and slower to carve.</p></li>
+      <li><b style="display:flex;align-items:center;gap:10px"><span style="width:14px;height:14px;border-radius:50%;background:#C9A15F"></span>Rajasthan</b><h3 class="h3">Jaisalmer</h3><p>A golden yellow limestone that glows in low sun. Lighter in tone, and best for crisp, shallow carving.</p></li>
+    </ol>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot__mark" aria-hidden="true">शिल्प</p>
+    <div class="foot__cols">
+      <div><h2>Shilp</h2><p class="small">Stone temples in the Nagara tradition, designed in full and shown in 3D and AR before they are built.</p></div>
+      <div><h2>Temples</h2><ul><li><a href="temples.html">The eight stages</a></li><li><a href="crafts.html">Crafts and stones</a></li><li><a href="work.html">Work</a></li></ul></div>
+      <div><h2>See it</h2><ul><li><a href="ar-vr.html">AR &amp; VR</a></li><li><a href="pramana/">Pramana</a></li></ul></div>
+      <div><h2>Talk to us</h2><ul><li><a href="contact.html">Begin a temple</a></li></ul></div>
+    </div>
+    <p class="small" style="margin-top:40px">All images are design renders of our study temple. © <span data-year>2026</span> Shilp.</p>
+  </div>
+</footer>
+
+<script src="js/site.js" defer></script>
+<script type="module" src="js/pillar.js"></script>
+</body>
+</html>
