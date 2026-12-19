@@ -1,5 +1,7 @@
 # Shilp: the new site
 
+Live (GitHub Pages, public): https://kalpesh-47.github.io/shilp-website-2/ · repository https://github.com/kalpesh-47/shilp-website-2
+
 A new, separate site for Shilp, built on the real temple model from `D:\Temple_VR_Project`. The old site in `..\Shilp Website` is untouched.
 
 Static HTML, CSS and JavaScript, no build step. three.js 0.170 and model-viewer 4.0 load from CDNs (jsDelivr and Google), and the fonts from Google Fonts.
@@ -70,7 +72,8 @@ To redo a render: `blender.exe -b --factory-startup --python scripts/render_site
 ## Before it goes live
 
 - **Form.** `contact.html` checks its fields and then says that nothing was sent. Connect it to a real endpoint, and change the thank-you text.
-- **AR needs HTTPS.** Phones only start AR on a secure page, so AR can't be tried from `localhost` on a computer. Host the site over HTTPS, or use a tunnel, to test it on a phone.
+- **AR needs HTTPS.** Phones only start AR on a secure page. Test it on the GitHub Pages address above, not on `localhost`.
+- **Pramana on Pages.** The Pramana link (`pramana/`) works only through `serve.js`; on GitHub Pages it is a 404, because Pramana is a separate repository.
 - **AR on real devices is untested.** Checked in a desktop browser only: the model loads, it turns, and the hotspots sit on the right parts. Not yet checked: Scene Viewer on an Android phone, Quick Look on an iPhone, and whether the USDZ stands upright in Quick Look.
 - **Copy.** The stage heights and sizes are measured from the model. The descriptions of stones, parts and process are general. Check the wording, the Hindi names and the claims (for example, the VR walkthrough on the AR page) with whoever speaks for Shilp.
 - **Photographs.** Every image is a design render and is captioned as one. Add photographs of built work to `work.html` when there are some.
